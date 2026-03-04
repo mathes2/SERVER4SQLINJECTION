@@ -1,0 +1,3 @@
+cd /home/sose/SERVER4SQLINJECTION
+source .venv/bin/activate
+python3 server4injection.py
